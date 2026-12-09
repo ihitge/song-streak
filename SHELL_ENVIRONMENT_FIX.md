@@ -31,13 +31,13 @@ This document describes an investigation that was thorough and well-reasoned, bu
 
 **Shell Environment (STALE):**
 ```
-EXPO_PUBLIC_GEMINI_API_KEY=AIzaSyDJMZGszieQXmPmNENpYJtfMLeFcyrlX60  ❌ OLD (leaked)
+EXPO_PUBLIC_GEMINI_API_KEY=<REDACTED: revoked Google API key>  ❌ OLD (leaked)
 EXPO_PUBLIC_GEMINI_API_URL=https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent  ❌ OLD (deprecated)
 ```
 
 **`.env` File (CORRECT):**
 ```
-EXPO_PUBLIC_GEMINI_API_KEY=AIzaSyDvv1hBb1ga1lydKXHJ2_Z3BZpnUg05GEg  ✅ NEW (valid)
+EXPO_PUBLIC_GEMINI_API_KEY=<REDACTED: revoked Google API key>  ✅ NEW (valid)
 EXPO_PUBLIC_GEMINI_API_URL=https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent  ✅ NEW (current)
 ```
 

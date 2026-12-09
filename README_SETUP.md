@@ -105,10 +105,10 @@ npm run dev
 All required variables are configured:
 
 ```
-EXPO_PUBLIC_GEMINI_API_KEY=AIzaSyDJMZGszieQXmPmNENpYJtfMLeFcyrlX60
+EXPO_PUBLIC_GEMINI_API_KEY=<REDACTED: revoked Google API key>
 EXPO_PUBLIC_GEMINI_API_URL=https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
 EXPO_PUBLIC_SUPABASE_URL=https://rqeokuqipkphsugzktit.supabase.co
-EXPO_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+EXPO_PUBLIC_SUPABASE_ANON_KEY=<your-supabase-anon-key>
 ```
 
 ### Supabase Setup

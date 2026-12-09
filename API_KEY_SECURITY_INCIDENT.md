@@ -10,7 +10,7 @@
 
 Your Gemini API key was detected as leaked by Google's security systems and permanently disabled with a **403 PERMISSION_DENIED** error.
 
-**Leaked Key:** `AIzaSyDJMZGszieQXmPmNENpYJtfMLeFcyrlX60`
+**Leaked Key:** `<REDACTED: revoked Google API key>`
 
 ### Root Causes
 1. **API Key in `.env` committed to git** - The file was not in `.gitignore`
@@ -219,7 +219,7 @@ After implementing all fixes:
    # Should output: .env.example
 
 4. Verify no commits expose the key
-   $ git log --all -S "AIzaSyDJMZGszieQXmPmNENpYJtfMLeFcyrlX60"
+   $ git log --all -S "<REDACTED: revoked Google API key>"
    # Shows commits where key appears
 ```
 

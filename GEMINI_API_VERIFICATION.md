@@ -57,7 +57,7 @@ The Gemini API is **now fully functional** with your new API key. Testing confir
 
 ### Current Setup (.env)
 ```
-EXPO_PUBLIC_GEMINI_API_KEY=AIzaSyDvv1hBb1ga1lydKXHJ2_Z3BZpnUg05GEg
+EXPO_PUBLIC_GEMINI_API_KEY=<REDACTED: revoked Google API key>
 EXPO_PUBLIC_GEMINI_API_URL=https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent
 ```
 
