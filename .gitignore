@@ -50,3 +50,6 @@ yarn-error.*
 *.png
 !assets/**/*.png
 !assets/**/*.jpeg
+
+# per-person identity pin (GH_CONFIG_DIR); written by /sort-repo
+.envrc
