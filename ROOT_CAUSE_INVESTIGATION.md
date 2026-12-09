@@ -173,7 +173,7 @@ The error handling prioritizes VALIDATION_ERROR and CONFIG_ERROR. Everything els
 ```typescript
 // TEMPORARY: Replace with hardcoded values for testing
 const apiUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
-const apiKey = 'AIzaSyDvv1hBb1ga1lydKXHJ2_Z3BZpnUg05GEg';
+const apiKey = '<REDACTED: revoked Google API key>';
 ```
 
 This bypasses environment variable loading entirely. If it works with hardcoded values, the problem is environment variables.

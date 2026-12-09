@@ -16,11 +16,11 @@ Shell environment variables with OLD/stale API key values were overriding the `.
 ### Evidence Supporting Hypothesis
 ```
 Shell Environment (Found):
-EXPO_PUBLIC_GEMINI_API_KEY=AIzaSyDJMZGszieQXmPmNENpYJtfMLeFcyrlX60  ❌ OLD (leaked)
+EXPO_PUBLIC_GEMINI_API_KEY=<REDACTED: revoked Google API key>  ❌ OLD (leaked)
 EXPO_PUBLIC_GEMINI_API_URL=...gemini-1.5-flash:generateContent        ❌ OLD (deprecated)
 
 .env File (Expected):
-EXPO_PUBLIC_GEMINI_API_KEY=AIzaSyDvv1hBb1ga1lydKXHJ2_Z3BZpnUg05GEg  ✅ NEW (valid)
+EXPO_PUBLIC_GEMINI_API_KEY=<REDACTED: revoked Google API key>  ✅ NEW (valid)
 EXPO_PUBLIC_GEMINI_API_URL=...gemini-2.5-flash:generateContent        ✅ NEW (current)
 ```
 
